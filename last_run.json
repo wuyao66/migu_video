@@ -1,15 +1,15 @@
 {
-  "last_run_utc": "2026-11-30T11:48:39Z",
-  "last_run_cst": "2026-11-30 19:48:39",
-  "status": "ok",
-  "channels": 98,
-  "cctv_channels": 16,
-  "ok_channels": 98,
-  "failed_channels": 0,
-  "retries": 0,
-  "duration_sec": 54.7,
+  "last_run_utc": "2026-12-01T02:29:51Z",
+  "last_run_cst": "2026-12-01 10:29:51",
+  "status": "degraded",
+  "channels": 102,
+  "cctv_channels": 15,
+  "ok_channels": 102,
+  "failed_channels": 1,
+  "retries": 22,
+  "duration_sec": 149.7,
   "exit_code_migu": 0,
   "exit_code_sort": 0,
-  "run_start": "2026-11-30T11:47:45Z",
-  "run_id": "46412554510"
+  "run_start": "2026-12-01T02:27:22Z",
+  "run_id": "46561173209"
 }
