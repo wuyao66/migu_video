@@ -1,15 +1,15 @@
 {
-  "last_run_utc": "2026-12-12T05:57:26Z",
-  "last_run_cst": "2026-12-12 13:57:26",
+  "last_run_utc": "2026-12-12T22:24:52Z",
+  "last_run_cst": "2026-12-13 06:24:52",
   "status": "ok",
-  "channels": 104,
+  "channels": 105,
   "cctv_channels": 17,
-  "ok_channels": 104,
+  "ok_channels": 105,
   "failed_channels": 0,
   "retries": 0,
-  "duration_sec": 55.6,
+  "duration_sec": 46.1,
   "exit_code_migu": 0,
   "exit_code_sort": 0,
-  "run_start": "2026-12-12T05:56:31Z",
-  "run_id": "48938864229"
+  "run_start": "2026-12-12T22:24:06Z",
+  "run_id": "49034048505"
 }
